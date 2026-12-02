@@ -1,16 +1,23 @@
-# Node rules:
-## Grunt intermediate storage (http://gruntjs.com/creating-plugins#storing-task-files)
-.grunt
+# Datos operativos crudos y bases de datos locales del POS (confidenciales / pesados)
+data/raw/
+data/reviews/
+*.fdb
+*.FDB
 
-## Dependency directory
-## Commenting this out is preferred by some people, see
-## https://docs.npmjs.com/misc/faq#should-i-check-my-node_modules-folder-into-git
-node_modules
+# Archivos temporales de Excel
+~$*.xlsx
+~$*.xls
 
-# Book build output
-_book
+# Entornos virtuales y caché de Python / Jupyter
+.ipynb_checkpoints/
+__pycache__/
+*.py[cod]
+.venv/
+venv/
+env/
+.env
 
-# eBook build output
-*.epub
-*.mobi
-*.pdf
+# Archivos del sistema operativo
+.DS_Store
+Thumbs.db
+desktop.ini
