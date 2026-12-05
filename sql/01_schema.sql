@@ -24,9 +24,9 @@ CREATE TABLE IF NOT EXISTS branches (
 );
 
 INSERT INTO branches (branch_id, name, opened_on, status) VALUES
-    ('S', 'SUCURSAL S', '2020-01-05', 'ACTIVA-PRINCIPAL'),
-    ('C', 'SUCURSAL C', '2021-01-05', 'EN PROCESO DE CIERRE'),
-    ('Y', 'SUCURSAL Y', '2022-01-29', 'ACTIVA-EN CRECIMIENTO')
+    ('S', 'EURUS', '2020-01-05', 'ACTIVA-PRINCIPAL'),
+    ('C', 'AMBAR', '2021-01-05', 'EN PROCESO DE CIERRE'),
+    ('Y', 'NATY', '2022-01-29', 'ACTIVA-EN CRECIMIENTO')
 ON CONFLICT (branch_id) DO NOTHING;
 
 -- -----------------------------------------------------------------------------
